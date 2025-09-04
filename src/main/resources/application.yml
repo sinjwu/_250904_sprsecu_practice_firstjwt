@@ -1,0 +1,3 @@
+jwt:
+  secret: "mySecretKeyForJWTTokenGenerationAndValidationPurpose123456789"
+  expiration: 3600
